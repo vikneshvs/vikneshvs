@@ -30,7 +30,6 @@ I enjoy building practical security solutions, investigating suspicious activiti
 ![Wazuh](https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge&logo=wazuh&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
 ![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
@@ -66,7 +65,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
   the Wazuh Dashboard.
 - Configured agent registration, manager communication, and monitoring policies to establish an endto-end SIEM monitoring and threat detection lab. 
 
-[View GitHub Repository](https://github.com/
+[View GitHub Repository](https://github.com/vikneshvs/WAZUH-Home-Lab---SIEM-and-File-Integrity-Monitoring)
 
 ### 2. Intrusion Detection & Brute-Force Detection Using Snort 3
 
@@ -88,11 +87,11 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Validated detection and quarantine using the safe EICAR test file.
 - Automated persistent monitoring through Bash and systemd.
 
-[View GitHub Repository](https://github.com
+
 
 ### 4. Vulnerability Assessment & Penetration Testing
 
-**Web Application Security | SQL Injection | XSS | API Security**
+**Web Application Security | SQL Injection | XSS | Session Hijacking**
 
 - Performed manual and automated security testing on various web applications to identify critical
   security flaws.
@@ -103,7 +102,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Prepared detailed technical reports highlighting the root causes and providing remediation steps for
   each identified vulnerability 
 
-[View Case Study](https://
+[View Case Study](https://www.linkedin.com/in/viknesh-v-s-soc/details/projects/edit/forms/573685045/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B0uDzSXYXQR6pyyUmwkOMYg%3D%3D)
 
 
 ## 💼 Professional Experience
