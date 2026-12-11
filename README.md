@@ -1,66 +1,169 @@
-## Hi, I'm VIKNESH V S 👋
+# Hi, I'm VIKNESH V S. 👋
 
-A Certified SOC Analyst,  with a technical background in Computer Hardware Engineering.  Proficient in SIEM operations, Log analysis, Log monitoring, Log management, and Tools such  as Virus Total, SQL map, Wireshark, Burp Suite and using Splunk,Wazuh with hands-on experience in  identifying vulnerabilities. Demonstrated expertise through specialized labs and intensive SOC  training. Dedicated to proactive threat detection and seeking to launch a career as SOC  Analyst.
+### SOC Analyst | SIEM (Splunk, Wazuh) | Threat Detection | Incident Response | MITRE ATT&CK | Blue Team
 
-<a href="https://www.linkedin.com/in/viknesh-v-s-soc/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+Proactive SOC Analyst with hands-on cybersecurity internship experience and practical knowledge of SIEM tools such as Splunk and Wazuh, threat intelligence, incident response, and MITRE ATT&CK.
 
-<details>
-  <summary>More about me</summary>
+My technical interests include security event investigation, alert triage and escalation, vulnerability assessment, network intrusion detection, and endpoint malware monitoring. I have worked on practical projects involving Wazuh SIEM deployment and File Integrity Monitoring, Snort IDS, ClamAV malware analysis, and Vulnerability Assessment and Penetration Testing (VAPT).
 
-- **Name**: VIKNESH V S
-- **From**: India
-- SOC Analyst | Log Analysis | Vulnerability Assessment & Management | SIEM Monitoring | Threat Detection & Incident Response 
-- I have experience in Log Analysis,SIEM Tools, vulnerability assessment, penetration testing, and social engineering.
-- I’m currently developing my expertise in Security Operations Center (SOC) operations, cybersecurity monitoring, threat detection, incident response, network security, and industry-recognized cybersecurity certifications.
+EC-Council Certified SOC Analyst with CICSA certification and a Diploma in Computer Hardware Engineering. I have also completed 24 hands-on blue-team challenges through TryHackMe Advent of Cyber 2025.
 
-</details>
-<br>
+I enjoy building practical security solutions, investigating suspicious activities, analysing security events, and documenting technical findings. I am eager to strengthen my skills and contribute to a Security Operations Center through continuous learning and hands-on experience.
+
+🌐 **Portfolio:** [.github.io](https://.github.io/)
 
 ---
 
-<h2 id="knowledge_skills" align=''> Knowledge & Skills </h2>
+## 🔐 Cybersecurity Focus Areas
 
-<br>
+- **SOC Operations:** Alert investigation, security event analysis, log searches, suspicious activity identification, and incident investigation fundamentals.
+- **SIEM & Threat Intelligence:** Splunk, IOC analysis, event correlation concepts, and MITRE ATT&CK.
+- **Network Security:** Snort 3 IDS, custom detection rules, network traffic analysis, SSH/FTP monitoring, and brute-force detection.
+- **Endpoint Security:** ClamAV, malware detection, file monitoring, and automated quarantine.
+- **Vulnerability Assessment:** Reconnaissance, endpoint enumeration, SQL injection testing, REST API security testing, and CVE analysis.
+- **Cloud & Infrastructure:** AWS EC2, Docker, Linux administration, firewall configuration, and security automation.
 
-<div style="border: 2px solid #22F700; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
-  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-    <img src="https://img.shields.io/badge/SIEM-00A4EF?style=for-the-badge&logo=securityscorecard&color=000000" alt="SIEM" /> 
-    <img src="https://img.shields.io/badge/Log_Analysis-4CAF50?style=for-the-badge&logo=files&color=000000" alt="Log Analysis" />
-    <img src="https://img.shields.io/badge/Log_Management-FF6633?style=for-the-badge&color=000000" alt="Log Management" />
-    <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&color=000000" alt="VirusTotal" />
-    <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&color=000000" alt="Burp Suite" />
-      <img src="https://img.shields.io/badge/Metasploit-008C8C?style=for-the-badge&logo=metasploit&color=000000" alt="Metasploit" />
-      <img src="https://img.shields.io/badge/Wireshark-009639?style=for-the-badge&logo=wireshark&color=000000" alt="Wireshark" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&color=000000" alt="Linux" />
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&color=000000" alt="Ubuntu" />
-      <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&color=000000" alt="Kali Linux" />
-    <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&color=000000" alt="HTML" />
-    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&color=000000" alt="C" />
-      <img src="https://img.shields.io/badge/C%2B%2B-F34B7F?style=for-the-badge&logo=c%2B%2B&color=000000" alt="C++" />
-     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&color=000000" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&color=000000" alt="Java" />
+## 🛠️ Technical Skills
+
+**SIEM & Security Investigation**
+
+![Wazuh](https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge&logo=wazuh&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort-EE3124?style=for-the-badge)
+
+**Programming & Automation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Cloud, Systems & Infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 🚀 Featured Cybersecurity Projects
+
+### 1. Wazuh SIEM Deployment and File Integrity Monitoring
+
+**Wazuh SIEM | Ubuntu Server | Windows Endpoint | Syscheck | FIM | Log Analysis | Vulnerability Detection | Real-Time Alerting | Security Monitoring | Threat Detection**
+
+- Deployed and configured Wazuh SIEM on an Ubuntu Server VM and onboarded a Windows endpoint
+  agent for centralized security monitoring.
+- Configured log analysis, intrusion detection, vulnerability detection, real-time alerting, and File
+  Integrity Monitoring (FIM) capabilities.
+- Implemented real-time Syscheck monitoring for critical Windows directories to detect unauthorized
+  file creation, modification, and deletion.
+- Validated the deployment by performing controlled file changes and verifying security alerts through
+  the Wazuh Dashboard.
+- Configured agent registration, manager communication, and monitoring policies to establish an endto-end SIEM monitoring and threat detection lab. 
+
+[View GitHub Repository](https://github.com/
+
+### 2. Intrusion Detection & Brute-Force Detection Using Snort 3
+
+**Snort 3 | Linux | Hydra | SSH | FTP**
+
+- Configured Snort 3 IDS with custom detection rules.
+- Simulated controlled SSH and FTP brute-force activity using Hydra.
+- Validated detection through real-time alerts and security logs.
+- Investigated source/destination addresses, ports, timestamps, and rule signatures.
+
+[View GitHub Repository](https://
+
+### 3. Endpoint Malware Detection & Automated Quarantine
+
+**ClamAV | FreshClam | Bash | systemd | Linux**
+
+- Implemented Linux-based malware scanning using ClamAV.
+- Developed file monitoring and automated quarantine workflows.
+- Validated detection and quarantine using the safe EICAR test file.
+- Automated persistent monitoring through Bash and systemd.
+
+[View GitHub Repository](https://github.com
+
+### 4. Vulnerability Assessment & Penetration Testing
+
+**Web Application Security | SQL Injection | XSS | API Security**
+
+- Performed manual and automated security testing on various web applications to identify critical
+  security flaws.
+- Successfully identified and documented vulnerabilities including SQL Injection (SQLi), Cross-Site
+  Scripting (XSS),
+- Session Hijacking, and OTP By passing. Used Burp Suite and SQL map to exploit vulnerabilities in
+  a controlled environment and analyzed the potential business impact
+- Prepared detailed technical reports highlighting the root causes and providing remediation steps for
+  each identified vulnerability 
+
+[View Case Study](https://
 
 
-  </div>
-</div>
+## 💼 Professional Experience
+
+**Cybersecurity Intern — HackWise Academy**
+
+*On-site | July 2026 – October 2026*
+
+- Developed practical cybersecurity projects through hands-on exercises and technical sessions.
+- Worked with Snort, ClamAV, VirtualBox, Docker, and AWS during project development and testing.
+- Applied defensive and offensive security concepts in controlled lab environments.
+- Configured, tested, and troubleshot security tools and documented implementation evidence.
+
+## 🎓 Education
+
+**Diploma in Computer Hardware Engineering**
+
+Government Polytechnic College | 2022–2025
+
+## 📜 Certifications
+
+- **Certified SOC Analyst (CSA)** — EC-Council | March 2026
+- **Certified IT Infrastructure and Cyber SOC Analyst (CICSA)** — Red Team Hacker Academy | April 2026
+
+## 📚 Professional Development & Achievements
+
+- Completed **24 TryHackMe Advent of Cyber 2025 blue-team challenges within 30 days**, covering log analysis, phishing investigation, alert triage, escalation, and SOC workflows.
+- Completed an InfoSecLabs SIEM use-case lab involving brute-force followed by successful authentication, impossible-travel VPN logins, and ransomware canary-file tampering.
+- Attended a Threat Intelligence Integration with Wazuh workshop, covering SIEM correlation, IOC management, and MITRE ATT&CK-aligned threat intelligence workflows.
+- Progressing through the InfoSecLabs SOC Analyst Level 1 learning path.
+
+## 📈 Professional Development Timeline
+
+| Period | Activity |
+|---|---|
+| 2022–2025 | Diploma in Computer Hardware Engineering |
+| 2025–2026 | Cybersecurity projects, practical labs, and VAPT |
+| March 2026 | EC-Council CSA certification |
+| April 2026 | CICSA certification |
+| 2026–2029 | Bachelor of Computer Applications (BCA) |
+| July–October 2026 | Cybersecurity Internship at HackWise Academy |
+
+
+## 🎯 Current Learning Interests
+
+- SOC alert investigation and incident response.
+- Threat hunting and detection engineering.
+- Windows authentication and security event analysis.
+- Network intrusion detection.
+- Cloud infrastructure and security monitoring.
+- AI-assisted threat detection and cyber deception.
+
+## 🤝 Connect With Me
+
+I'm interested in connecting with cybersecurity professionals, SOC analysts, security researchers, and teams working on defensive security.
+
+- 🌐 **Portfolio:** [.github.io](https://vikneshvs.github.io/)
+- 💼 **LinkedIn:** [linkedin.com/in/viknesh-v-s-soc](https://www.linkedin.com/in/viknesh-v-s-soc)
+- 🐙 **GitHub:** [github.com/vikneshvs](https://github.com/vikneshvs)
 
 ---
-<h2 id="Certifications" align=''> Certifications </h2>
 
-<div>
-<img src="https://img.shields.io/badge/CSA-Certified-red?style=for-the-badge&color=000000" alt="CSA Certification" />
-<img src="https://img.shields.io/badge/Cisco-Cyber%20Threat%20Management-red?style=for-the-badge&color=000000" alt="Cisco Cyber Threat Management Certification" />
-<img src="https://img.shields.io/badge/CICSA-Certified-red?style=for-the-badge&color=000000" alt="CICSA Certified IT Infrastructure & Cyber SOC Analyst" /></div>
-
----
-
-<h2 id="Projects" align=''> Projects </h2>
-
-
-| **Project**      | **Description**                                                                                  |
-|-------------------|--------------------------------------------------------------------------------------------------|
-| **[Wazuh SIEM Deployment & File Integrity Monitoring](https://github.com/vikneshvs/WAZUH-Home-Lab---SIEM-and-File-Integrity-Monitoring)**    | This project involves setting up a private virtual lab using Wazuh to create a self-hosted SIEM/XDR platform. Its main goal is to enable real-time security monitoring and centralized data collection across different operating systems. |
-| **[Project 2](https://github.com/)**    | Short Description |
-| **[Project 3](https://github.com/)**    | Short Description | 
-
----
+*Building practical cybersecurity skills through hands-on projects, security investigation, and continuous learning.*
