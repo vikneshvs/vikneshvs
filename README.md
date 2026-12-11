@@ -76,7 +76,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Validated detection through real-time alerts and security logs.
 - Investigated source/destination addresses, ports, timestamps, and rule signatures.
 
-[View GitHub Repository](https://
+
 
 ### 3. Endpoint Malware Detection & Automated Quarantine
 
@@ -117,6 +117,10 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Configured, tested, and troubleshot security tools and documented implementation evidence.
 
 ## 🎓 Education
+
+**Bachelor of Computer Applications (BCA)**
+
+Indira Gandhi National Open University (IGNOU) | 2026-2029
 
 **Diploma in Computer Hardware Engineering**
 
