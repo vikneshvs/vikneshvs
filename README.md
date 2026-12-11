@@ -163,7 +163,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 I'm interested in connecting with cybersecurity professionals, SOC analysts, security researchers, and teams working on defensive security.
 
-- 🌐 **Portfolio:** [.github.io](https://vikneshvs.github.io/)
+- 🌐 **Portfolio:** [.github.io]()
 - 💼 **LinkedIn:** [linkedin.com/in/viknesh-v-s-soc](https://www.linkedin.com/in/viknesh-v-s-soc)
 - 🐙 **GitHub:** [github.com/vikneshvs](https://github.com/vikneshvs)
 
