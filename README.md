@@ -118,13 +118,11 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 ## 🎓 Education
 
--**Bachelor of Computer Applications (BCA)**
+- **Bachelor of Computer Applications (BCA)**
+    Indira Gandhi National Open University (IGNOU) | 2026-2029
 
-  Indira Gandhi National Open University (IGNOU) | 2026-2029
-
--**Diploma in Computer Hardware Engineering**
-
-  Government Polytechnic College | 2022–2025
+- **Diploma in Computer Hardware Engineering**
+    Government Polytechnic College | 2022–2025
 
 ## 📜 Certifications
 
