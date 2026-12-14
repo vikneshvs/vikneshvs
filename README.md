@@ -2,7 +2,7 @@
 
 ### SOC Analyst | SIEM (Splunk, Wazuh) | Threat Detection | Incident Response | MITRE ATT&CK | Blue Team
 
-Proactive SOC Analyst with hands-on cybersecurity internship experience and practical knowledge of SIEM tools such as Splunk and Wazuh, threat intelligence, incident response, and MITRE ATT&CK.
+SOC Analyst with hands-on cybersecurity internship experience and practical knowledge of SIEM tools such as Splunk and Wazuh, threat intelligence, incident response, and MITRE ATT&CK.
 
 My technical interests include security event investigation, alert triage and escalation, vulnerability assessment, network intrusion detection, and endpoint malware monitoring. I have worked on practical projects involving Wazuh SIEM deployment and File Integrity Monitoring, Snort IDS, ClamAV malware analysis, and Vulnerability Assessment and Penetration Testing (VAPT).
 
