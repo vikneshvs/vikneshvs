@@ -17,7 +17,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 ## 🔐 Cybersecurity Focus Areas
 
 - **SOC Operations:** Alert investigation, security event analysis, log searches, suspicious activity identification, and incident investigation fundamentals.
-- **SIEM & Threat Intelligence:** Splunk, IOC analysis, event correlation concepts, and MITRE ATT&CK.
+- **SIEM & Threat Intelligence:** Splunk, Wazuh, IOC analysis, event correlation concepts, and MITRE ATT&CK.
 - **Network Security:** Snort 3 IDS, custom detection rules, network traffic analysis, SSH/FTP monitoring, and brute-force detection.
 - **Endpoint Security:** ClamAV, malware detection, file monitoring, and automated quarantine.
 - **Vulnerability Assessment:** Reconnaissance, endpoint enumeration, SQL injection testing, REST API security testing, and CVE analysis.
