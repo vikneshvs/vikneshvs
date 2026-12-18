@@ -100,8 +100,9 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Session Hijacking, and OTP By passing. Used Burp Suite and SQL map to exploit vulnerabilities in
   a controlled environment and analyzed the potential business impact
 - Prepared detailed technical reports highlighting the root causes and providing remediation steps for
-  each identified vulnerability 
-
+  each identified vulnerability
+  
+[View GitHub Repository](https://github.com/vikneshvs/Web-Application-Vulnerability-Assessment-and-Penetration-Testing)
 [View Case Study](https://github.com/vikneshvs/Web-Application-Vulnerability-Assessment-and-Penetration-Testing/blob/main/VIKNESH%20V%20S_PROJECT.pdf)
 
 
