@@ -89,7 +89,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 
 
-### 4. Vulnerability Assessment & Penetration Testing
+### 4. Web Application Vulnerability Assessment and Penetration Testing
 
 **Web Application Security | SQL Injection | XSS | Session Hijacking**
 
