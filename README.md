@@ -102,7 +102,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 - Prepared detailed technical reports highlighting the root causes and providing remediation steps for
   each identified vulnerability 
 
-[View Case Study](https://www.linkedin.com/in/viknesh-v-s-soc/details/projects/edit/forms/573685045/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B0uDzSXYXQR6pyyUmwkOMYg%3D%3D)
+[View Case Study](https://github.com/vikneshvs/Web-Application-Vulnerability-Assessment-and-Penetration-Testing/blob/main/VIKNESH%20V%20S_PROJECT.pdf)
 
 
 ## 💼 Professional Experience
