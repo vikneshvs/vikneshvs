@@ -63,7 +63,7 @@ AI-Based Security Gateway | Python | FastAPI | Ollama | Qwen3 | AI-Assisted Thre
 - Deployed the project in an Ubuntu-based AWS EC2 environment, configuring NGINX as a reverse proxy and systemd for application service management.
 - Successfully tested the gateway using controlled SQL Injection requests, recording an HTTP 403 Forbidden response with a risk score of 80 and confirming that the malicious request was not forwarded to the backend.
 
-[View GitHub Repository]()
+[View GitHub Repository](https://github.com/vikneshvs/AI-Based-Security-Gateway)
 
 ### 2. Wazuh SIEM Deployment and File Integrity Monitoring
 
