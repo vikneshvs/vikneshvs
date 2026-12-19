@@ -51,7 +51,21 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 ## 🚀 Featured Cybersecurity Projects
 
-### 1. Wazuh SIEM Deployment and File Integrity Monitoring
+## 1. AI-Based Security Gateway – Intelligent Threat Detection & Web Application Protection
+
+AI-Based Security Gateway | Python | FastAPI | Ollama | Qwen3 | AI-Assisted Threat Analysis | AWS EC2 | Ubuntu Server | NGINX | HTTP Inspection | SQL Injection Detection | Risk Assessment | Security Monitoring
+- Designed and developed an AI-Based Security Gateway using Python and FastAPI to inspect incoming HTTP requests before they reach a protected backend application.
+- Implemented rule-based security inspection to identify suspicious request patterns, including SQL Injection indicators and potentially malicious input parameters.
+- Developed a risk assessment mechanism to evaluate incoming requests and support security decisions based on detected threats and configured security policies.
+- Integrated an AI-assisted analysis architecture using Ollama and the Qwen3 language model to provide contextual interpretation of suspicious requests and support threat investigation.
+- Implemented request filtering, security event logging, and backend protection to monitor incoming traffic and prevent configured malicious requests from reaching the application.
+- Developed a web-based security dashboard to provide visibility into gateway status, request information, security events, threat analysis, and risk information.
+- Deployed the project in an Ubuntu-based AWS EC2 environment, configuring NGINX as a reverse proxy and systemd for application service management.
+- Successfully tested the gateway using controlled SQL Injection requests, recording an HTTP 403 Forbidden response with a risk score of 80 and confirming that the malicious request was not forwarded to the backend.
+
+[View GitHub Repository]()
+
+### 2. Wazuh SIEM Deployment and File Integrity Monitoring
 
 **Wazuh SIEM | Ubuntu Server | Windows Endpoint | Syscheck | FIM | Log Analysis | Vulnerability Detection | Real-Time Alerting | Security Monitoring | Threat Detection**
 
@@ -67,7 +81,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 [View GitHub Repository](https://github.com/vikneshvs/WAZUH-Home-Lab---SIEM-and-File-Integrity-Monitoring)
 
-### 2. Intrusion Detection & Brute-Force Detection Using Snort 3
+### 3. Intrusion Detection & Brute-Force Detection Using Snort 3
 
 **Snort 3 | Linux | Hydra | SSH | FTP**
 
@@ -78,7 +92,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 [View GitHub Repository](https://github.com/vikneshvs/snort-ids-brute-force-detection)
 
-### 3. Endpoint Malware Detection & Automated Quarantine
+### 4. Endpoint Malware Detection & Automated Quarantine
 
 **ClamAV | FreshClam | Bash | systemd | Linux**
 
@@ -89,7 +103,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 [View GitHub Repository](https://github.com/vikneshvs/Endpoint_Malware_Detection_and_Automated_Quarantine)
 
-### 4. Web Application Vulnerability Assessment and Penetration Testing
+### 5. Web Application Vulnerability Assessment and Penetration Testing
 
 **Web Application Security | SQL Injection | XSS | Session Hijacking**
 
