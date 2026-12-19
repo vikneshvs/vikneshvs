@@ -53,7 +53,8 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 ## 1. AI-Based Security Gateway – Intelligent Threat Detection & Web Application Protection
 
-AI-Based Security Gateway | Python | FastAPI | Ollama | Qwen3 | AI-Assisted Threat Analysis | AWS EC2 | Ubuntu Server | NGINX | HTTP Inspection | SQL Injection Detection | Risk Assessment | Security Monitoring
+**AI-Based Security Gateway | Python | FastAPI | Ollama | Qwen3 | AI-Assisted Threat Analysis | AWS EC2 | Ubuntu Server | NGINX | HTTP Inspection | SQL Injection Detection | Risk Assessment | Security Monitoring**
+
 - Designed and developed an AI-Based Security Gateway using Python and FastAPI to inspect incoming HTTP requests before they reach a protected backend application.
 - Implemented rule-based security inspection to identify suspicious request patterns, including SQL Injection indicators and potentially malicious input parameters.
 - Developed a risk assessment mechanism to evaluate incoming requests and support security decisions based on detected threats and configured security policies.
