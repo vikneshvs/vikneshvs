@@ -10,7 +10,7 @@ EC-Council Certified SOC Analyst with CICSA certification and a Diploma in Compu
 
 I enjoy building practical security solutions, investigating suspicious activities, analysing security events, and documenting technical findings. I am eager to strengthen my skills and contribute to a Security Operations Center through continuous learning and hands-on experience.
 
-🌐 **Portfolio:** [.github.io](https://.github.io/)
+🌐 **Portfolio:** [.github.io](https://vikneshvs.github.io/)
 
 ------
 
