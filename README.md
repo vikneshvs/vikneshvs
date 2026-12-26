@@ -12,7 +12,7 @@ I enjoy building practical security solutions, investigating suspicious activiti
 
 🌐 **Portfolio:** [.github.io](https://vikneshvs.github.io/)
 
-------
+-------
 
 ## 🔐 Cybersecurity Focus Areas
 
